@@ -86,6 +86,24 @@ function createG1MappingConfig(store) {
         ]
       },
       {
+        id: "tr-ultra-30tb-auto",
+        title: "🇹🇷 土区 Ultra 30TB (20x) · ₺2,949.99 · 自动前缀（覆盖所有变体）",
+        description: "用前缀匹配 g1.ios.30tb. → g1.ios.30tb.m，覆盖 app 可能发送的全部 30TB 源编号变体（.ai.pro.m、.ai.pro.m.v2、.ai.pro.month…）。会清空其它规则。需土区 Apple ID；实际金额与周期以 App Store 收银台为准。",
+        replaceAll: true,
+        rules: [
+          { match: "prefix", from: "g1.ios.30tb.", to: "g1.ios.30tb.m", enabled: true }
+        ]
+      },
+      {
+        id: "tr-ultra-20tb-auto",
+        title: "🇹🇷 土区 Ultra 20TB (5x) · ₺1,989.99 · 自动前缀",
+        description: "前缀匹配 g1.ios.20tb. → g1.ios.20tb.m，覆盖所有 20TB 源编号变体。会清空其它规则。需土区 Apple ID。",
+        replaceAll: true,
+        rules: [
+          { match: "prefix", from: "g1.ios.20tb.", to: "g1.ios.20tb.m", enabled: true }
+        ]
+      },
+      {
         id: "pro-12months-90p",
         title: "⚠️ [可弹窗但促销已停·回退原价] <s>2TB / Pro 5TB · 全年 12个月 1折 (90p)</s>",
         description: "【2026-11-26 实测：商品 ID 仍存在可弹窗，但 Apple Store 后台已关闭 $1.99 首年 1 折属性，弹窗显示原价 $19.99/月】仅把 g1.ios.2tb.ai.m 改写为 g1.2tb.ai.12months_ip_90p。",

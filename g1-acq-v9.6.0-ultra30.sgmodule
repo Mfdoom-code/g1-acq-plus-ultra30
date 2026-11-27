@@ -1,0 +1,14 @@
+#!name=G1 ACQ Plus v9.6.0 (Ultra 30TB TRY)
+#!desc=v9.6.0 patché : ajoute les templates « 土区 Ultra 30TB (20x) · ₺2,949.99 » (uniquement 30TB, ou en conservant les autres règles). Basé sur Dgkncn/g1-acq-plus v9.6.0 (fork de crhywun/g1-acq). Scripts épinglés sur le commit 8742ee9a0ecefb8b7aced01b974133d62277e6bf.
+#!system=ios
+
+[Rule]
+# 拦截 UDP 443，促使支持回退的 HTTP/3 请求改走 TCP。
+AND,((PROTOCOL,UDP),(DEST-PORT,443)),REJECT-NO-DROP
+
+[Script]
+g1-acq = type=http-response,pattern=^https:\/\/one\.google\.com\/,requires-body=1,max-size=0,script-path=https://raw.githubusercontent.com/Mfdoom-code/g1-acq-plus-ultra30/8742ee9a0ecefb8b7aced01b974133d62277e6bf/g1-acq.js
+g1-sku-report = type=http-request,pattern=^https:\/\/one\.google\.com\/g1-sku-report\/?(?:\?.*)?$,requires-body=1,max-size=0,script-path=https://raw.githubusercontent.com/Mfdoom-code/g1-acq-plus-ultra30/8742ee9a0ecefb8b7aced01b974133d62277e6bf/g1-sku-report.js
+
+[MITM]
+hostname = %APPEND% one.google.com

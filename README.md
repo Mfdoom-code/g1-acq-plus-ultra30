@@ -8,6 +8,8 @@ templates dans la console locale `https://one.google.com/g1-sku-report` :
 |---|---|
 | **🇹🇷 土区 Ultra 30TB (20x) · ₺2,949.99 · 仅 30TB** (`tr-ultra-30tb-only`) | `replaceAll: true` — **efface** les autres règles et n'installe que `g1.ios.30tb.ai.pro.m` → `g1.ios.30tb.m` |
 | **🇹🇷 土区 Ultra 30TB (20x) · ₺2,949.99 · 保留现有规则** (`tr-ultra-30tb-plus-pro`) | `replaceAll: false` — **ajoute** la règle 30 TB **en gardant** les autres (ex. « 1 元开 Pro ») |
+| **🇹🇷 土区 Ultra 30TB (20x) · ₺2,949.99 · 自动前缀（覆盖所有变体）** (`tr-ultra-30tb-auto`) | **préfixe** `g1.ios.30tb.` → `g1.ios.30tb.m` — couvre **toutes** les variantes 30 TB envoyées par l'app (`.ai.pro.m`, `.ai.pro.m.v2`, `.ai.pro.month`…) |
+| **🇹🇷 土区 Ultra 20TB (5x) · ₺1,989.99 · 自动前缀** (`tr-ultra-20tb-auto`) | **préfixe** `g1.ios.20tb.` → `g1.ios.20tb.m` — idem pour le 20 TB |
 
 ## Installation
 

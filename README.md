@@ -16,7 +16,7 @@ templates dans la console locale `https://one.google.com/g1-sku-report` :
 Dans Shadowrocket : `Configuration` → `Modules` → `+` → ajouter l'URL :
 
 ```
-https://raw.githubusercontent.com/Mfdoom-code/g1-acq-ultra30/main/g1-acq-v9.6.0-ultra30.sgmodule
+https://raw.githubusercontent.com/Mfdoom-code/g1-acq-plus-ultra30/main/g1-acq-v9.6.0-ultra30.sgmodule
 ```
 
 Puis **activer** le module, **décocher** l'ancien « G1 ACQ Plus v9.6.0 », et **reconnecter**.
